@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IEP Proof</title>
+  <meta name="description" content="IEP Proof is a private, on-device app for organizing special-education records and preparing for IEP meetings." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header wrap">
+    <a class="brand" href="./">
+      <span class="brand-name">IEP Proof</span>
+      <span class="brand-tag">Private records. On your device.</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="./" aria-current="page">Home</a>
+      <a href="privacy/">Privacy</a>
+      <a href="support/">Support</a>
+      <a href="recording/">Recording</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>IEP Proof</h1>
+      <p>
+        A private, evidence-first iPhone app that helps parents and self-advocates
+        organize special-education records, prepare for meetings, and keep a
+        clear, source-linked timeline — all on your device.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="privacy/">Privacy policy</a>
+        <a class="btn btn-ghost" href="support/">Support</a>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Local first</h2>
+      <p>
+        Documents, recordings, transcripts, and findings stay on your iPhone,
+        encrypted at rest. There is no account to create and no backend that
+        receives your content.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>You approve the record</h2>
+      <p>
+        Drafts from on-device transcription and analysis are suggestions only.
+        You review, edit, and approve what becomes part of your record or an export.
+      </p>
+    </section>
+
+    <p class="muted small">
+      Generated records are reviewed by you and are not legal advice.
+    </p>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>&copy; <span id="y"></span> IEP Proof</p>
+    <p><a href="privacy/">Privacy</a> · <a href="support/">Support</a> · <a href="recording/">Recording information</a></p>
+  </footer>
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>
