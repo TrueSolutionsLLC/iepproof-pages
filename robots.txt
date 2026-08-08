@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://truesolutionsllc.github.io/iepproof-pages/sitemap.xml
